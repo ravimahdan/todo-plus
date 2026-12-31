@@ -1,0 +1,513 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 16:44+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: desklet.js:254
+msgid "Are you sure you want to remove this task?"
+msgstr ""
+
+#: desklet.js:255
+#, javascript-format
+msgid "Are you sure you want to remove %d tasks?"
+msgstr ""
+
+#: desklet.js:292
+msgid "Edit task"
+msgstr ""
+
+#: desklet.js:292
+msgid "Save"
+msgstr ""
+
+#: desklet.js:292
+msgid "Cancel"
+msgstr ""
+
+#: desklet.js:293
+msgid "Due date"
+msgstr ""
+
+#: desklet.js:293
+msgid "At a set time"
+msgstr ""
+
+#: desklet.js:303
+msgid "Could not open the edit window"
+msgstr ""
+
+#: desklet.js:316
+msgid "The task was not changed"
+msgstr ""
+
+#: desklet.js:360
+#, javascript-format
+msgid "Task due: %s"
+msgstr ""
+
+#: desklet.js:462
+#, javascript-format
+msgid "%d of %d done"
+msgstr ""
+
+#: desklet.js:468
+#, javascript-format
+msgid "Undo delete (%d)"
+msgstr ""
+
+#: desklet.js:483 toolbar.js:17
+msgid "Add new task"
+msgstr ""
+
+#: desklet.js:484
+msgid "Undo delete"
+msgstr ""
+
+#: desklet.js:485
+msgid "Remove completed tasks"
+msgstr ""
+
+#. settings-schema.json->hide-completed->description
+#: desklet.js:486 toolbar.js:28
+msgid "Hide completed tasks"
+msgstr ""
+
+#: taskList.js:27
+#, javascript-format
+msgid "Invalid date: %s"
+msgstr ""
+
+#: taskList.js:35
+msgid "Today"
+msgstr ""
+
+#: taskList.js:36
+msgid "Tomorrow"
+msgstr ""
+
+#: taskList.js:37
+msgid "Yesterday"
+msgstr ""
+
+#: taskList.js:74
+msgid "No tasks. Click here to add one."
+msgstr ""
+
+#: taskList.js:74
+msgid "All tasks are done."
+msgstr ""
+
+#: toolbar.js:18
+msgid "Edit selected tasks"
+msgstr ""
+
+#: toolbar.js:19
+msgid "Mark selected tasks as done or not done"
+msgstr ""
+
+#: toolbar.js:21
+msgid "Mark selected tasks as important or not important"
+msgstr ""
+
+#: toolbar.js:23
+msgid "Move selected tasks up"
+msgstr ""
+
+#: toolbar.js:24
+msgid "Move selected tasks down"
+msgstr ""
+
+#: toolbar.js:25
+msgid "Remove selected tasks"
+msgstr ""
+
+#: toolbar.js:28
+msgid "Show completed tasks"
+msgstr ""
+
+#. metadata.json->name
+msgid "TODO Plus"
+msgstr ""
+
+#. metadata.json->description
+msgid ""
+"TODO list on your desktop with undo, reminders, reordering and scrolling. "
+"Based on the TODO Desklet by NotSirius-A."
+msgstr ""
+
+#. settings-schema.json->todo-page->title
+msgid "TODO"
+msgstr ""
+
+#. settings-schema.json->preferences-page->title
+msgid "Preferences"
+msgstr ""
+
+#. settings-schema.json->theme-page->title
+msgid "Theme"
+msgstr ""
+
+#. settings-schema.json->todo-section->title
+msgid "Add or modify your tasks here"
+msgstr ""
+
+#. settings-schema.json->general-preferences-section->title
+msgid "General"
+msgstr ""
+
+#. settings-schema.json->todo-preferences-section->title
+msgid "TODO list"
+msgstr ""
+
+#. settings-schema.json->layout-section->title
+msgid "Layout"
+msgstr ""
+
+#. settings-schema.json->TODO-task-theme-section->title
+msgid "TODO tasks"
+msgstr ""
+
+#. settings-schema.json->toolbar-theme-section->title
+msgid "Toolbar"
+msgstr ""
+
+#. settings-schema.json->desklet-decorations-section->title
+msgid "Desklet decorations"
+msgstr ""
+
+#. settings-schema.json->reminders-section->title
+msgid "Reminders"
+msgstr ""
+
+#. settings-schema.json->todo-bottom-label->description
+msgid ""
+"Changes here appear on the desktop straight away.\n"
+"\n"
+"On the desktop:\n"
+" - Left-click a task to edit it. Enter saves, Shift+Enter starts a new line, Escape cancels\n"
+" - Left-click the icon to mark it done or not done\n"
+" - Right-click to select tasks for the toolbar\n"
+" - Middle-click to remove a task\n"
+" - Use the toolbar edit button to set a due date, or to type with ibus/fcitx\n"
+"\n"
+"In this window, type \\n in a name for a new line. Due dates look like 2026-01-31 or 2026-01-31 14:30."
+msgstr ""
+
+#. settings-schema.json->todo-list->columns->title
+msgid "Done"
+msgstr ""
+
+#. settings-schema.json->todo-list->columns->title
+msgid "Important"
+msgstr ""
+
+#. settings-schema.json->todo-list->columns->title
+msgid "Name"
+msgstr ""
+
+#. settings-schema.json->todo-list->columns->title
+msgid "Due (YYYY-MM-DD HH:MM)"
+msgstr ""
+
+#. settings-schema.json->is-toolbar-enabled->description
+msgid "Enable toolbar"
+msgstr ""
+
+#. settings-schema.json->is-toolbar-enabled->tooltip
+msgid "Tasks can be selected only while the toolbar is shown."
+msgstr ""
+
+#. settings-schema.json->is-sort-enabled->description
+msgid "Group tasks by done and not done"
+msgstr ""
+
+#. settings-schema.json->is-sort-enabled->tooltip
+msgid "Show done and not done tasks separately."
+msgstr ""
+
+#. settings-schema.json->is-sort-reversed->description
+msgid "Completed tasks first"
+msgstr ""
+
+#. settings-schema.json->is-sort-reversed->tooltip
+msgid "Show done tasks above the others."
+msgstr ""
+
+#. settings-schema.json->column-number->description
+msgid "Number of columns"
+msgstr ""
+
+#. settings-schema.json->column-number->tooltip
+msgid "Increase or decrease the number of columns on the layout."
+msgstr ""
+
+#. settings-schema.json->text-shadow->description
+msgid "Text shadow"
+msgstr ""
+
+#. settings-schema.json->text-shadow-color->description
+msgid "Text shadow color"
+msgstr ""
+
+#. settings-schema.json->show-decorations->description
+msgid "Show desklet decorations"
+msgstr ""
+
+#. settings-schema.json->font->description
+msgid "Font"
+msgstr ""
+
+#. settings-schema.json->font->tooltip
+msgid "Change the font (some fonts may not work)"
+msgstr ""
+
+#. settings-schema.json->text-color->description
+msgid "Text color"
+msgstr ""
+
+#. settings-schema.json->text-color->tooltip
+msgid "Set the task text color."
+msgstr ""
+
+#. settings-schema.json->scale-size->description
+msgid "Desklet size, mostly impacts width"
+msgstr ""
+
+#. settings-schema.json->scale-size->tooltip
+msgid "Increase or decrease the size of this desklet using this scale factor."
+msgstr ""
+
+#. settings-schema.json->is-task-bg-transparent->description
+msgid "Transparent background"
+msgstr ""
+
+#. settings-schema.json->is-task-bg-transparent->tooltip
+msgid "Select if you want a transparent background."
+msgstr ""
+
+#. settings-schema.json->task-background->description
+#. settings-schema.json->toolbar-background->description
+msgid "Background color"
+msgstr ""
+
+#. settings-schema.json->task-background->tooltip
+msgid "Set the task background."
+msgstr ""
+
+#. settings-schema.json->task-border-width->description
+msgid "Border width (set to 0 to disable border)"
+msgstr ""
+
+#. settings-schema.json->task-border-width->tooltip
+msgid "Increase or decrease the task border width."
+msgstr ""
+
+#. settings-schema.json->task-border-color->description
+#. settings-schema.json->toolbar-border-color->description
+msgid "Border color"
+msgstr ""
+
+#. settings-schema.json->task-border-color->tooltip
+msgid ""
+"Set the task border color (Transparent border will add more padding to "
+"tasks)."
+msgstr ""
+
+#. settings-schema.json->task-background-important->description
+msgid "Background when marked as important"
+msgstr ""
+
+#. settings-schema.json->task-background-important->tooltip
+msgid "Set the task background when marked as important."
+msgstr ""
+
+#. settings-schema.json->task-border-color-important->description
+msgid "Border color when marked as important"
+msgstr ""
+
+#. settings-schema.json->task-border-color-important->tooltip
+msgid ""
+"Set the task border color when marked as important (Transparent border will "
+"add more padding to tasks)."
+msgstr ""
+
+#. settings-schema.json->task-icon-size->description
+msgid "Task icon size (set to 0 to disable icons)"
+msgstr ""
+
+#. settings-schema.json->task-icon-size->tooltip
+msgid "Increase or decrease the icon size (set to 0 to disable icons)."
+msgstr ""
+
+#. settings-schema.json->task-marked-icon->description
+msgid "Icon marked"
+msgstr ""
+
+#. settings-schema.json->task-not-marked-icon->description
+msgid "Icon not marked"
+msgstr ""
+
+#. settings-schema.json->toolbar-icon-size->description
+msgid "Icon size"
+msgstr ""
+
+#. settings-schema.json->toolbar-icon-size->tooltip
+msgid "Increase or decrease the icon size."
+msgstr ""
+
+#. settings-schema.json->toolbar-background->tooltip
+msgid "Set the toolbar background."
+msgstr ""
+
+#. settings-schema.json->toolbar-font-color->description
+msgid "Icon color"
+msgstr ""
+
+#. settings-schema.json->toolbar-font-color->tooltip
+msgid "Set the color of toolbar icons."
+msgstr ""
+
+#. settings-schema.json->toolbar-border-width->description
+msgid "Border width"
+msgstr ""
+
+#. settings-schema.json->toolbar-border-width->tooltip
+msgid ""
+"Increase or decrease the toolbar border width (set to 0 to disable border)."
+msgstr ""
+
+#. settings-schema.json->toolbar-border-color->tooltip
+msgid ""
+"Set the toolbar border color (Transparent border will add more padding to "
+"toolbar)."
+msgstr ""
+
+#. settings-schema.json->desklet-decorations-note->description
+msgid "Cinnamon can draw a border and header in System Settings → Desklets → General Settings. The themed task list shows its own heading when Cinnamon hides the header."
+msgstr ""
+
+#. settings-schema.json->desklet-header->description
+msgid "Desklet header"
+msgstr ""
+
+#. settings-schema.json->desklet-header->tooltip
+msgid "Set the title above the task list."
+msgstr ""
+
+#. settings-schema.json->are-toolbar-tooltips-enabled->description
+msgid "Enable toolbar tooltips"
+msgstr ""
+
+#. settings-schema.json->are-toolbar-tooltips-enabled->tooltip
+msgid ""
+"Select if you want tooltips to show up when hovering over toolbar buttons."
+msgstr ""
+
+#. settings-schema.json->are-task-tooltips-enabled->description
+msgid "Enable task tooltips"
+msgstr ""
+
+#. settings-schema.json->are-task-tooltips-enabled->tooltip
+msgid "Select if you want tooltips to show up when hovering over tasks."
+msgstr ""
+
+#. settings-schema.json->are-delete-task-dialogs-enabled->description
+msgid "Enable task delete confirmation popup"
+msgstr ""
+
+#. settings-schema.json->are-delete-task-dialogs-enabled->tooltip
+#. settings-schema.json->are-delete-toolbar-dialogs-enabled->tooltip
+msgid ""
+"Ask before deleting. Deleted tasks can be restored either way, until "
+"Cinnamon restarts."
+msgstr ""
+
+#. settings-schema.json->are-delete-toolbar-dialogs-enabled->description
+msgid "Enable toolbar delete confirmation popup"
+msgstr ""
+
+#. settings-schema.json->show-counter->description
+msgid "Show how many tasks are done"
+msgstr ""
+
+#. settings-schema.json->show-counter->tooltip
+msgid "Show a line such as \"3 of 8 done\" below the tasks."
+msgstr ""
+
+#. settings-schema.json->is-important-first->description
+msgid "Important tasks first"
+msgstr ""
+
+#. settings-schema.json->is-important-first->tooltip
+msgid "Show important tasks above the others."
+msgstr ""
+
+#. settings-schema.json->hide-completed->tooltip
+msgid "Completed tasks stay in the list, but are not shown on the desktop."
+msgstr ""
+
+#. settings-schema.json->reminders-enabled->description
+msgid "Show a notification when a task is due"
+msgstr ""
+
+#. settings-schema.json->reminders-enabled->tooltip
+msgid "Tasks need a due date for this."
+msgstr ""
+
+#. settings-schema.json->reminder-lead->description
+msgid "Notify before the set time"
+msgstr ""
+
+#. settings-schema.json->reminder-lead->tooltip
+msgid "For tasks with a time."
+msgstr ""
+
+#. settings-schema.json->reminder-lead->units
+msgid "minutes"
+msgstr ""
+
+#. settings-schema.json->reminder-hour->description
+msgid "Hour to notify on the day"
+msgstr ""
+
+#. settings-schema.json->reminder-hour->tooltip
+msgid "For tasks with a date but no time."
+msgstr ""
+
+#. settings-schema.json->reminder-hour->units
+msgid "h"
+msgstr ""
+
+#. settings-schema.json->max-height->description
+msgid "Maximum height of the task list (0 for no limit)"
+msgstr ""
+
+#. settings-schema.json->max-height->tooltip
+msgid "Longer lists scroll."
+msgstr ""
+
+#. settings-schema.json->max-height->units
+msgid "px"
+msgstr ""
+
+#. settings-schema.json->follow-system-theme->description
+msgid "Follow the Cinnamon theme"
+msgstr ""
+
+#. settings-schema.json->follow-system-theme->tooltip
+msgid "Turn off to use your custom appearance settings."
+msgstr ""

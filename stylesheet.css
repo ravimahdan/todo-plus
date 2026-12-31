@@ -1,0 +1,115 @@
+.todoplus-toolbar {
+    border-radius: 0.32em;
+    padding: 5px 10px;
+    spacing: 4px;
+}
+
+.todoplus-toolbar-button {
+    border-radius: 0.32em;
+    padding: 0.15em;
+}
+
+.todoplus-task,
+.todoplus-text-row {
+    border-radius: 0.32em;
+    padding: 0.18em 0.25em;
+    margin: 0.14em 0;
+}
+
+.todoplus-toolbar-button:hover,
+.todoplus-task:hover,
+.todoplus-check:hover,
+.todoplus-undo:hover,
+.todoplus-placeholder:hover {
+    box-shadow: 0px 0px 0px 999px inset rgba(255,255,255,0.15);
+}
+
+.todoplus-toolbar-button:active,
+.todoplus-custom .todoplus-task.selected {
+    box-shadow: 0px 0px 0px 999px inset rgba(255,255,255,0.4);
+}
+
+.todoplus-check {
+    border-radius: 0.32em;
+    padding: 0.15em;
+    margin-right: 0.2em;
+}
+
+.todoplus-name,
+.todoplus-entry {
+    padding: 0 0.15em;
+}
+
+.todoplus-custom .todoplus-entry {
+    border-radius: 0.2em;
+    background-color: rgba(0,0,0,0.25);
+    caret-color: white;
+    selection-background-color: rgba(255,255,255,0.4);
+}
+
+.todoplus-due {
+    font-size: 0.8em;
+    padding: 0 0.1875em;    /* 0.15em of the task font, to line up with the name */
+}
+
+.todoplus-due.overdue {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.todoplus-custom .todoplus-due.overdue {
+    color: rgb(255,200,90);
+}
+
+.todoplus-placeholder {
+    border-radius: 0.32em;
+}
+
+.todoplus-undo {
+    border-radius: 0.32em;
+    padding: 0 0.15em;
+    text-decoration: underline;
+}
+
+.todoplus-heading {
+    padding: 0.12em 0.2em 0.5em;
+    border-bottom: 1px solid rgba(128,128,128,0.5);
+    spacing: 0.7em;
+}
+
+.todoplus-title {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.todoplus-progress {
+    font-size: 0.85em;
+}
+
+.todoplus-themed .todoplus-toolbar {
+    background-color: rgba(128,128,128,0.12);
+    padding: 4px 6px;
+}
+
+.todoplus-themed .todoplus-task {
+    border: 1px solid rgba(128,128,128,0.52);
+    background-color: rgba(128,128,128,0.08);
+    padding: 0.28em 0.35em;
+    margin: 0.16em 0;
+    border-radius: 0.4em;
+}
+
+.todoplus-themed .todoplus-task.important {
+    font-weight: bold;
+}
+
+.todoplus-themed .todoplus-task.selected {
+    padding: 0.28em 0.35em;
+    text-decoration: underline;
+}
+
+.todoplus-themed .todoplus-toolbar-button:hover,
+.todoplus-themed .todoplus-task:hover,
+.todoplus-themed .todoplus-placeholder:hover {
+    box-shadow: 0 0 0 999px inset rgba(128,128,128,0.24);
+}

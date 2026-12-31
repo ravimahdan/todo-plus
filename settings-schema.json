@@ -1,0 +1,472 @@
+{
+    "layout": {
+        "type": "layout",
+        "pages": [
+            "todo-page",
+            "preferences-page",
+            "theme-page"
+        ],
+        "todo-page": {
+            "type": "page",
+            "title": "TODO",
+            "sections": [
+                "todo-section"
+            ]
+        },
+        "preferences-page": {
+            "type": "page",
+            "title": "Preferences",
+            "sections": [
+                "general-preferences-section",
+                "todo-preferences-section",
+                "reminders-section",
+                "desklet-decorations-section"
+            ]
+        },
+        "theme-page": {
+            "type": "page",
+            "title": "Theme",
+            "sections": [
+                "layout-section",
+                "TODO-task-theme-section",
+                "toolbar-theme-section"
+            ]
+        },
+        "todo-section": {
+            "type": "section",
+            "title": "Add or modify your tasks here",
+            "keys": [
+                "todo-list",
+                "todo-bottom-label"
+            ]
+        },
+        "general-preferences-section": {
+            "type": "section",
+            "title": "General",
+            "keys": [
+                "is-toolbar-enabled",
+                "are-toolbar-tooltips-enabled",
+                "are-task-tooltips-enabled",
+                "are-delete-task-dialogs-enabled",
+                "are-delete-toolbar-dialogs-enabled",
+                "show-counter"
+            ]
+        },
+        "todo-preferences-section": {
+            "type": "section",
+            "title": "TODO list",
+            "keys": [
+                "is-sort-enabled",
+                "is-sort-reversed",
+                "is-important-first",
+                "hide-completed"
+            ]
+        },
+        "layout-section": {
+            "type": "section",
+            "title": "Layout",
+            "keys": [
+                "follow-system-theme",
+                "scale-size",
+                "column-number",
+                "max-height"
+            ]
+        },
+        "TODO-task-theme-section": {
+            "type": "section",
+            "title": "TODO tasks",
+            "keys": [
+                "is-task-bg-transparent",
+                "task-background",
+                "task-border-width",
+                "task-border-color",
+                "task-icon-size",
+                "task-not-marked-icon",
+                "task-marked-icon",
+                "font",
+                "text-color",
+                "text-shadow",
+                "text-shadow-color",
+                "task-background-important",
+                "task-border-color-important"
+            ]
+        },
+        "toolbar-theme-section": {
+            "type": "section",
+            "title": "Toolbar",
+            "keys": [
+                "toolbar-background",
+                "toolbar-font-color",
+                "toolbar-icon-size",
+                "toolbar-border-width",
+                "toolbar-border-color"
+            ],
+            "dependency": "is-toolbar-enabled"
+        },
+        "desklet-decorations-section": {
+            "type": "section",
+            "title": "Desklet decorations",
+            "keys": [
+                "desklet-decorations-note",
+                "show-decorations",
+                "desklet-header"
+            ]
+        },
+        "reminders-section": {
+            "type": "section",
+            "title": "Reminders",
+            "keys": [
+                "reminders-enabled",
+                "reminder-lead",
+                "reminder-hour"
+            ]
+        }
+    },
+    "todo-bottom-label": {
+        "type": "label",
+        "description": "Changes here appear on the desktop straight away.\n\nOn the desktop:\n - Left-click a task to edit it. Enter saves, Shift+Enter starts a new line, Escape cancels\n - Left-click the icon to mark it done or not done\n - Right-click to select tasks for the toolbar\n - Middle-click to remove a task\n - Use the toolbar edit button to set a due date, or to type with ibus/fcitx\n\nIn this window, type \\n in a name for a new line. Due dates look like 2026-01-31 or 2026-01-31 14:30."
+    },
+    "todo-list": {
+        "type": "list",
+        "columns": [
+            {
+                "id": "is-marked-done",
+                "title": "Done",
+                "type": "boolean",
+                "default": false
+            },
+            {
+                "id": "is-marked-important",
+                "title": "Important",
+                "type": "boolean",
+                "default": false
+            },
+            {
+                "id": "name",
+                "title": "Name",
+                "type": "string",
+                "default": ""
+            },
+            {
+                "id": "due",
+                "title": "Due (YYYY-MM-DD HH:MM)",
+                "type": "string",
+                "default": ""
+            }
+        ],
+        "height": 350,
+        "default": [
+            {
+                "is-marked-done": false,
+                "is-marked-important": false,
+                "name": "Left-click a task to edit it",
+                "due": ""
+            },
+            {
+                "is-marked-done": false,
+                "is-marked-important": false,
+                "name": "Left-click the icon to mark it done",
+                "due": ""
+            },
+            {
+                "is-marked-done": false,
+                "is-marked-important": false,
+                "name": "Right-click to select, then use the toolbar",
+                "due": ""
+            },
+            {
+                "is-marked-done": false,
+                "is-marked-important": false,
+                "name": "Middle-click to delete, then undo below",
+                "due": ""
+            },
+            {
+                "is-marked-done": false,
+                "is-marked-important": true,
+                "name": "This is important",
+                "due": ""
+            },
+            {
+                "is-marked-done": true,
+                "is-marked-important": false,
+                "name": "This is done",
+                "due": ""
+            }
+        ],
+        "show-buttons": true
+    },
+    "is-toolbar-enabled": {
+        "type": "switch",
+        "description": "Enable toolbar",
+        "default": true,
+        "tooltip": "Tasks can be selected only while the toolbar is shown."
+    },
+    "is-sort-enabled": {
+        "type": "switch",
+        "description": "Group tasks by done and not done",
+        "default": true,
+        "tooltip": "Show done and not done tasks separately."
+    },
+    "is-sort-reversed": {
+        "type": "switch",
+        "description": "Completed tasks first",
+        "default": false,
+        "tooltip": "Show done tasks above the others.",
+        "dependency": "is-sort-enabled"
+    },
+    "column-number": {
+        "type": "spinbutton",
+        "default": 1,
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "description": "Number of columns",
+        "tooltip": "Increase or decrease the number of columns on the layout."
+    },
+    "text-shadow": {
+        "dependency": "!follow-system-theme",
+        "type": "switch",
+        "description": "Text shadow",
+        "default": false
+    },
+    "text-shadow-color": {
+        "type": "colorchooser",
+        "default": "rgba(0,0,0,0.8)",
+        "description": "Text shadow color",
+        "dependency": "text-shadow"
+    },
+    "show-decorations": {
+        "type": "switch",
+        "description": "Show desklet decorations",
+        "default": true
+    },
+    "font": {
+        "dependency": "!follow-system-theme",
+        "type": "fontchooser",
+        "description": "Font",
+        "default": "Ubuntu Regular 13",
+        "tooltip": "Change the font (some fonts may not work)"
+    },
+    "text-color": {
+        "dependency": "!follow-system-theme",
+        "type": "colorchooser",
+        "default": "rgb(255,255,255)",
+        "description": "Text color",
+        "tooltip": "Set the task text color."
+    },
+    "follow-system-theme": {
+        "type": "switch",
+        "default": true,
+        "description": "Follow the Cinnamon theme",
+        "tooltip": "Turn off to use your custom appearance settings."
+    },
+    "scale-size": {
+        "type": "spinbutton",
+        "default": 2,
+        "min": 0.5,
+        "max": 15,
+        "step": 0.2,
+        "description": "Desklet size, mostly impacts width",
+        "tooltip": "Increase or decrease the size of this desklet using this scale factor."
+    },
+    "is-task-bg-transparent": {
+        "dependency": "!follow-system-theme",
+        "type": "switch",
+        "default": false,
+        "description": "Transparent background",
+        "tooltip": "Select if you want a transparent background."
+    },
+    "task-background": {
+        "type": "colorchooser",
+        "default": "rgb(40,105,198)",
+        "description": "Background color",
+        "tooltip": "Set the task background.",
+        "dependency": "!is-task-bg-transparent"
+    },
+    "task-border-width": {
+        "dependency": "!follow-system-theme",
+        "type": "spinbutton",
+        "default": 2,
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "description": "Border width (set to 0 to disable border)",
+        "tooltip": "Increase or decrease the task border width."
+    },
+    "task-border-color": {
+        "type": "colorchooser",
+        "default": "rgba(0,0,0,0.45)",
+        "description": "Border color",
+        "tooltip": "Set the task border color (Transparent border will add more padding to tasks).",
+        "dependency": "task-border-width>0"
+    },
+    "task-background-important": {
+        "type": "colorchooser",
+        "default": "rgb(200,40,40)",
+        "description": "Background when marked as important",
+        "tooltip": "Set the task background when marked as important.",
+        "dependency": "!is-task-bg-transparent"
+    },
+    "task-border-color-important": {
+        "type": "colorchooser",
+        "default": "rgba(255,255,255,0.2)",
+        "description": "Border color when marked as important",
+        "tooltip": "Set the task border color when marked as important (Transparent border will add more padding to tasks).",
+        "dependency": "task-border-width>0"
+    },
+    "task-icon-size": {
+        "type": "spinbutton",
+        "default": 10,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "description": "Task icon size (set to 0 to disable icons)",
+        "tooltip": "Increase or decrease the icon size (set to 0 to disable icons)."
+    },
+    "task-marked-icon": {
+        "type": "iconfilechooser",
+        "default": "radio-checked-symbolic",
+        "description": "Icon marked",
+        "dependency": "task-icon-size>0"
+    },
+    "task-not-marked-icon": {
+        "type": "iconfilechooser",
+        "default": "radio-symbolic",
+        "description": "Icon not marked",
+        "dependency": "task-icon-size>0"
+    },
+    "toolbar-icon-size": {
+        "type": "spinbutton",
+        "default": 18,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "description": "Icon size",
+        "tooltip": "Increase or decrease the icon size."
+    },
+    "toolbar-background": {
+        "dependency": "!follow-system-theme",
+        "type": "colorchooser",
+        "default": "rgb(40,105,198)",
+        "description": "Background color",
+        "tooltip": "Set the toolbar background."
+    },
+    "toolbar-font-color": {
+        "dependency": "!follow-system-theme",
+        "type": "colorchooser",
+        "default": "rgb(255,255,255)",
+        "description": "Icon color",
+        "tooltip": "Set the color of toolbar icons."
+    },
+    "toolbar-border-width": {
+        "dependency": "!follow-system-theme",
+        "type": "spinbutton",
+        "default": 2,
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "description": "Border width",
+        "tooltip": "Increase or decrease the toolbar border width (set to 0 to disable border)."
+    },
+    "toolbar-border-color": {
+        "type": "colorchooser",
+        "default": "rgba(0,0,0, 0.45)",
+        "description": "Border color",
+        "tooltip": "Set the toolbar border color (Transparent border will add more padding to toolbar).",
+        "dependency": "toolbar-border-width>0"
+    },
+    "desklet-decorations-note": {
+        "type": "label",
+        "description": "Cinnamon can draw a border and header in System Settings → Desklets → General Settings. The themed task list shows its own heading when Cinnamon hides the header."
+    },
+    "desklet-header": {
+        "type": "entry",
+        "default": "TODO",
+        "description": "Desklet header",
+        "tooltip": "Set the title above the task list."
+    },
+    "are-toolbar-tooltips-enabled": {
+        "type": "switch",
+        "default": true,
+        "description": "Enable toolbar tooltips",
+        "tooltip": "Select if you want tooltips to show up when hovering over toolbar buttons."
+    },
+    "are-task-tooltips-enabled": {
+        "type": "switch",
+        "default": false,
+        "description": "Enable task tooltips",
+        "tooltip": "Select if you want tooltips to show up when hovering over tasks."
+    },
+    "are-delete-task-dialogs-enabled": {
+        "type": "switch",
+        "default": false,
+        "description": "Enable task delete confirmation popup",
+        "tooltip": "Ask before deleting. Deleted tasks can be restored either way, until Cinnamon restarts."
+    },
+    "are-delete-toolbar-dialogs-enabled": {
+        "type": "switch",
+        "default": false,
+        "description": "Enable toolbar delete confirmation popup",
+        "tooltip": "Ask before deleting. Deleted tasks can be restored either way, until Cinnamon restarts."
+    },
+    "show-counter": {
+        "type": "switch",
+        "default": true,
+        "description": "Show how many tasks are done",
+        "tooltip": "Show a line such as \"3 of 8 done\" below the tasks."
+    },
+    "is-important-first": {
+        "type": "switch",
+        "default": false,
+        "description": "Important tasks first",
+        "tooltip": "Show important tasks above the others."
+    },
+    "hide-completed": {
+        "type": "switch",
+        "default": false,
+        "description": "Hide completed tasks",
+        "tooltip": "Completed tasks stay in the list, but are not shown on the desktop."
+    },
+    "reminders-enabled": {
+        "type": "switch",
+        "default": true,
+        "description": "Show a notification when a task is due",
+        "tooltip": "Tasks need a due date for this."
+    },
+    "reminder-lead": {
+        "type": "spinbutton",
+        "default": 0,
+        "min": 0,
+        "max": 1440,
+        "step": 5,
+        "description": "Notify before the set time",
+        "tooltip": "For tasks with a time.",
+        "units": "minutes",
+        "dependency": "reminders-enabled"
+    },
+    "reminder-hour": {
+        "type": "spinbutton",
+        "default": 9,
+        "min": 0,
+        "max": 23,
+        "step": 1,
+        "description": "Hour to notify on the day",
+        "tooltip": "For tasks with a date but no time.",
+        "units": "h",
+        "dependency": "reminders-enabled"
+    },
+    "max-height": {
+        "type": "spinbutton",
+        "default": 600,
+        "min": 0,
+        "max": 4000,
+        "step": 50,
+        "description": "Maximum height of the task list (0 for no limit)",
+        "tooltip": "Longer lists scroll.",
+        "units": "px"
+    },
+    "reminded-tasks": {
+        "type": "generic",
+        "default": []
+    }
+}

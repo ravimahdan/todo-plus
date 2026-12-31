@@ -1,0 +1,7 @@
+{
+    "uuid": "todo-plus@local",
+    "name": "TODO Plus",
+    "description": "TODO list on your desktop with undo, reminders, reordering and scrolling. Based on the TODO Desklet by NotSirius-A.",
+    "version": "1.0.0",
+    "max-instances": "5"
+}
